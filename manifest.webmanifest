@@ -1,6 +1,6 @@
 {
-  "name": "Chess Club",
-  "short_name": "Chess Club",
+  "name": "Champions",
+  "short_name": "Champions",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
